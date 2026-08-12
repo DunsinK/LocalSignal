@@ -1,0 +1,15 @@
+{
+  "id": "two-sum",
+  "title": "Two Sum",
+  "difficulty": 1,
+  "topics": ["arrays", "hashmap"],
+  "estimatedMinutes": 20,
+  "timeLimitMinutes": 35,
+  "maxScore": 100,
+  "functionName": "twoSum",
+  "languages": ["python", "javascript"],
+  "signatures": {
+    "python": "def twoSum(nums, target):",
+    "javascript": "function twoSum(nums, target) {"
+  }
+}

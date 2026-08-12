@@ -1,0 +1,17 @@
+.timer {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-h);
+  background: var(--bg-muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.35rem 0.65rem;
+}
+
+.timer--urgent {
+  color: #b42318;
+  background: #fef3f2;
+  border-color: #f9c6c1;
+}

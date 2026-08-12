@@ -1,0 +1,15 @@
+{
+  "id": "rotate-image",
+  "title": "Rotate Image",
+  "difficulty": 2,
+  "topics": ["arrays", "matrix"],
+  "estimatedMinutes": 25,
+  "timeLimitMinutes": 40,
+  "maxScore": 100,
+  "functionName": "rotateImage",
+  "languages": ["python", "javascript"],
+  "signatures": {
+    "python": "def rotateImage(a):",
+    "javascript": "function rotateImage(a) {"
+  }
+}

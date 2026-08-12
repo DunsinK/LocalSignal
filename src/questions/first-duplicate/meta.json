@@ -1,0 +1,15 @@
+{
+  "id": "first-duplicate",
+  "title": "First Duplicate",
+  "difficulty": 1,
+  "topics": ["arrays", "hashset"],
+  "estimatedMinutes": 20,
+  "timeLimitMinutes": 35,
+  "maxScore": 100,
+  "functionName": "firstDuplicate",
+  "languages": ["python", "javascript"],
+  "signatures": {
+    "python": "def firstDuplicate(a):",
+    "javascript": "function firstDuplicate(a) {"
+  }
+}
